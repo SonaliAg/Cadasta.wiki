@@ -75,4 +75,5 @@ Miscellaneous
 * What is GPS
 	
 Privacy Policy
-	
+
+Feedback
