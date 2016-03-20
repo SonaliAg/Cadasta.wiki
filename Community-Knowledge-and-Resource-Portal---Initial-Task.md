@@ -1,6 +1,6 @@
 **Q.Research potential software options for community and resource sharing portals. What works and what doesn't work as well?**
 
-Software Options-
+Software Options-  
 Moodle- According to what is needed right now, I would suggest the use of moodle for the community and the resource portals as it is one of the widely used open source portals. Since it is very user friendly and widely used, it is easier for people to adapt. It is also comparatively easy to setup and we can make changes according to our use also. It has all the features like login,forums, events, activities, profile,site news, calender, messages,  and can be linked to a mailing list thus all notifications can be sent to mailing list etc.  It can be modified to incorporate maps into it, as maps will be useful for Cadasta community. Resource sharing is one of the main objective of moodle. Since it is open source, a large community is there to help.
 
 
