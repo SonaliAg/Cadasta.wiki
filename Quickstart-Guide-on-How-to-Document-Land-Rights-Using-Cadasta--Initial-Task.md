@@ -35,7 +35,7 @@ Cadsta Platform
       1. Functionality(Mapping Boundaries)
       1. Requirements (GPS, Mobile Phones,installation)
       1. App
-        1. How to use
+        1. How to use (capturing and uploading)
     1. Tool 2
       1. Functionality
       1. Requirements
@@ -51,7 +51,7 @@ Cadsta Platform
       1. Functionality
       1. Requirements
       1. App
-        1. How to use
+        1. How to use (capturing and uploading data)
   1. Purpose 3 (Resource Sharing)
     1. Tool 1
       1. Functionality
