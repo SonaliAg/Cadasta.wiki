@@ -4,7 +4,7 @@ Initial Task for Application: As a first task, please propose a list of 10 quest
 
 
 Ans  
-1)What are different technologies and tools are used in the daily activities like for the communication and the collection of the data.    
+1)What are different technologies and tools are used in the daily activities like for the communication and the collection of the data.      
 2)What are the purpose of each of these.     
 3)What type of data is mostly handled and how it is cataloged and documented.     
 4)What are the activities which are necessary but do not include technology (to find out whether those activities can be made more efficient using technology)    
